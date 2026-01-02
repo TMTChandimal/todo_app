@@ -1,0 +1,35 @@
+body {
+  font-family: Arial, sans-serif;
+}
+h2 {
+  margin-bottom: 10px;
+}
+#todo-input {
+  padding: 6px;
+  width: 200px;
+}
+#add-todobtn {
+  margin-left: 5px;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+#todo-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 15px;
+}
+.todo-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+.todo-item span {
+  margin-right: 10px;
+}
+.delete-btn {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 4px 8px;
+  cursor: pointer;
+}
